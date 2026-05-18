@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bharti Ramchandani — Your friend in Portugal</title>
+<meta name="description" content="Bharti Ramchandani helps expats build a life in Portugal. From visa to citizenship — guided by someone who's walked the road." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-home">
+
+<!-- NAV -->
+<header class="nav">
+  <a href="index.html" class="nav__brand">
+    <span class="nav__brand-mark">BR</span>
+    <span class="nav__brand-name">Bharti Ramchandani</span>
+  </a>
+  <nav class="nav__links">
+    <a href="index.html" class="nav__link active">Home</a>
+    <a href="about.html" class="nav__link">About</a>
+    <a href="rumo.html" class="nav__link nav__link--accent">Rumo →</a>
+    <a href="contact.html" class="nav__link">Contact</a>
+  </nav>
+  <button class="nav__toggle" aria-label="Menu" id="navToggle">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__grain"></div>
+
+  <div class="hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow reveal">
+        <span class="eyebrow__dot"></span>
+        Olá, from Porto, Portugal
+      </p>
+      <h1 class="hero__title reveal" style="--delay:.08s">
+        Your <em>friend</em><br>
+        in Portugal —<br>
+        <span class="hero__title-accent">from visa<br>to citizenship.</span>
+      </h1>
+      <p class="hero__lede reveal" style="--delay:.18s">
+        I'm Bharti. For years, I've been the voice on YouTube guiding thousands
+        of newcomers through Portugal's paperwork, language, and quietly
+        beautiful chaos. Now, with <strong>Rumo</strong>, we do it together — properly.
+      </p>
+      <div class="hero__ctas reveal" style="--delay:.28s">
+        <a href="rumo.html" class="btn btn--primary">
+          <span>Explore Rumo Services</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="about.html" class="btn btn--ghost">My story</a>
+      </div>
+    </div>
+
+    <div class="hero__portrait reveal" style="--delay:.12s">
+      <div class="portrait">
+        <div class="portrait__frame">
+          <!-- SVG illustrated portrait placeholder, replace with real photo -->
+          <svg viewBox="0 0 300 380" xmlns="http://www.w3.org/2000/svg" aria-label="Portrait of Bharti Ramchandani">
+            <defs>
+              <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#e9b888"/>
+                <stop offset="100%" stop-color="#c47750"/>
+              </linearGradient>
+              <linearGradient id="skin-grad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#d4a07a"/>
+                <stop offset="100%" stop-color="#b27d5c"/>
+              </linearGradient>
+              <linearGradient id="shawl-grad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#1e4d52"/>
+                <stop offset="100%" stop-color="#0d3338"/>
+              </linearGradient>
+            </defs>
+
+            <!-- background -->
+            <rect width="300" height="380" fill="url(#bg-grad)"/>
+
+            <!-- azulejo pattern hints -->
+            <g opacity=".18" stroke="#fff" stroke-width=".8" fill="none">
+              <circle cx="40" cy="60" r="18"/>
+              <circle cx="40" cy="60" r="10"/>
+              <circle cx="260" cy="40" r="14"/>
+              <path d="M250 320 Q260 310 270 320 T290 320"/>
+              <path d="M20 280 Q30 270 40 280 T60 280"/>
+            </g>
+
+            <!-- subtle door arch behind -->
+            <path d="M75 380 L75 200 Q150 130 225 200 L225 380 Z" fill="#fff" opacity=".08"/>
+
+            <!-- shoulders / shawl -->
+            <path d="M40 380 Q80 290 150 290 Q220 290 260 380 Z" fill="url(#shawl-grad)"/>
+            <path d="M120 295 Q150 280 180 295 L175 320 Q150 312 125 320 Z" fill="#0d3338" opacity=".4"/>
+
+            <!-- neck -->
+            <rect x="135" y="240" width="30" height="55" rx="14" fill="url(#skin-grad)"/>
+
+            <!-- hair back -->
+            <path d="M90 220 Q90 130 150 120 Q210 130 210 220 L210 280 Q150 250 90 280 Z" fill="#231311"/>
+
+            <!-- face -->
+            <ellipse cx="150" cy="200" rx="55" ry="65" fill="url(#skin-grad)"/>
+
+            <!-- hair front -->
+            <path d="M95 175 Q95 130 150 122 Q205 130 205 175 Q200 160 180 158 Q165 145 150 148 Q135 145 120 158 Q100 160 95 175 Z" fill="#1a0d0c"/>
+
+            <!-- eyebrows -->
+            <path d="M122 188 Q132 184 142 188" stroke="#1a0d0c" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <path d="M158 188 Q168 184 178 188" stroke="#1a0d0c" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+            <!-- eyes -->
+            <ellipse cx="132" cy="200" rx="4" ry="3" fill="#231311"/>
+            <ellipse cx="168" cy="200" rx="4" ry="3" fill="#231311"/>
+            <circle cx="133" cy="199" r="1.2" fill="#fff"/>
+            <circle cx="169" cy="199" r="1.2" fill="#fff"/>
+
+            <!-- nose -->
+            <path d="M150 208 Q146 222 150 230 Q154 228 154 224" stroke="#8e5a40" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+
+            <!-- bindi -->
+            <circle cx="150" cy="170" r="2.5" fill="#a83232"/>
+
+            <!-- lips -->
+            <path d="M138 244 Q150 252 162 244 Q150 248 138 244 Z" fill="#a64d4a"/>
+            <path d="M138 244 Q150 240 162 244" stroke="#7a3733" stroke-width="1.2" fill="none"/>
+
+            <!-- earrings hint -->
+            <circle cx="97" cy="218" r="3" fill="#d4af37"/>
+            <circle cx="203" cy="218" r="3" fill="#d4af37"/>
+
+            <!-- subtle shadow -->
+            <ellipse cx="150" cy="270" rx="50" ry="6" fill="#000" opacity=".15"/>
+          </svg>
+        </div>
+        <div class="portrait__tag">
+          <span>Porto, PT</span>
+          <span class="portrait__tag-dot"></span>
+          <span>Since 2018</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- floating stats strip -->
+  <div class="hero__stats reveal" style="--delay:.42s">
+    <div class="stat">
+      <span class="stat__num">10K+</span>
+      <span class="stat__label">YouTube community</span>
+    </div>
+    <div class="stat">
+      <span class="stat__num">4</span>
+      <span class="stat__label">Languages spoken</span>
+    </div>
+    <div class="stat">
+      <span class="stat__num">2018</span>
+      <span class="stat__label">Living in Portugal</span>
+    </div>
+    <div class="stat">
+      <span class="stat__num">1,200+</span>
+      <span class="stat__label">Expats helped</span>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT I DO -->
+<section class="dual">
+  <div class="dual__inner">
+    <p class="eyebrow eyebrow--center">Two halves of the same journey</p>
+    <h2 class="section__title">The voice. And the platform.</h2>
+
+    <div class="dual__cards">
+
+      <article class="dual-card dual-card--bharti">
+        <div class="dual-card__top">
+          <span class="dual-card__tag">Personal</span>
+          <span class="dual-card__brand">Bharti Ramchandani</span>
+        </div>
+        <h3 class="dual-card__title">The voice you've trusted on YouTube.</h3>
+        <p class="dual-card__body">
+          The free videos, the visa walk-throughs, the honest tips from
+          someone who actually lives here. This is where my story lives —
+          and where you can book a 1:1 with me.
+        </p>
+        <ul class="dual-card__list">
+          <li>YouTube videos on visas, life and culture</li>
+          <li>1:1 consultations (Hindi · English · Português · Italiano)</li>
+          <li>Speaking, collaborations, press</li>
+        </ul>
+        <a href="about.html" class="link-arrow">About me <span>↗</span></a>
+      </article>
+
+      <article class="dual-card dual-card--rumo">
+        <div class="dual-card__top">
+          <span class="dual-card__tag dual-card__tag--alt">Platform</span>
+          <span class="dual-card__brand">Rumo</span>
+        </div>
+        <h3 class="dual-card__title">The platform that walks the road with you.</h3>
+        <p class="dual-card__body">
+          Rumo means <em>direction</em>. It's the trusted operating system for
+          expat life in Portugal — visa, NIF, bank, lease, taxes, community.
+          One relationship. One place. End to end.
+        </p>
+        <ul class="dual-card__list">
+          <li>8 launch services, fixed prices, no surprises</li>
+          <li>Stays with you from day one to citizenship</li>
+          <li>Built for the middle-market expat — not lawyers' wallets</li>
+        </ul>
+        <a href="rumo.html" class="link-arrow link-arrow--alt">Visit Rumo <span>↗</span></a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL STRIP -->
+<section class="testimonials">
+  <div class="testimonials__marquee" aria-hidden="false">
+    <div class="testimonials__track">
+      <figure class="quote">
+        <p>"I watched Bharti's videos for six months before moving. She made Portugal feel possible."</p>
+        <figcaption>— Aakash, Lisbon</figcaption>
+      </figure>
+      <figure class="quote">
+        <p>"Her NIF walk-through saved me a flight back to India. Honest, calm, no upsell."</p>
+        <figcaption>— Priya, Porto</figcaption>
+      </figure>
+      <figure class="quote">
+        <p>"Finally — a person, not a law firm. Bharti gets what it actually feels like."</p>
+        <figcaption>— Daniela, Braga</figcaption>
+      </figure>
+      <figure class="quote">
+        <p>"The only Portugal channel that doesn't sound like a brochure."</p>
+        <figcaption>— Tom, Faro</figcaption>
+      </figure>
+      <!-- duplicate for seamless loop -->
+      <figure class="quote">
+        <p>"I watched Bharti's videos for six months before moving. She made Portugal feel possible."</p>
+        <figcaption>— Aakash, Lisbon</figcaption>
+      </figure>
+      <figure class="quote">
+        <p>"Her NIF walk-through saved me a flight back to India. Honest, calm, no upsell."</p>
+        <figcaption>— Priya, Porto</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- BRIDGE TO RUMO -->
+<section class="bridge">
+  <div class="bridge__inner">
+    <div class="bridge__col bridge__col--text">
+      <p class="eyebrow">Why I built Rumo</p>
+      <h2 class="section__title section__title--light">
+        Information alone doesn't&nbsp;help anyone move&nbsp;countries.
+      </h2>
+      <p class="bridge__body">
+        After years of answering the same questions in DMs, I kept thinking:
+        people don't need <em>more advice</em>. They need someone to actually
+        walk with them. To handle the NIF appointment. To explain the lease
+        clause. To still be there a year later when the residency renewal
+        comes around.
+      </p>
+      <p class="bridge__body">
+        That's Rumo. Not a law firm, not a forum, not a checklist. A trusted
+        platform that does the work — and stays.
+      </p>
+      <a href="rumo.html" class="btn btn--primary btn--on-dark">
+        <span>See the 8 launch services</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+
+    <div class="bridge__col bridge__col--mark">
+      <div class="rumo-mark">
+        <svg viewBox="0 0 260 260" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="rumo-ring" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#e9b888"/>
+              <stop offset="100%" stop-color="#c47750"/>
+            </linearGradient>
+          </defs>
+          <circle cx="130" cy="130" r="118" stroke="url(#rumo-ring)" stroke-width="1.5" fill="none" opacity=".5"/>
+          <circle cx="130" cy="130" r="98" stroke="url(#rumo-ring)" stroke-width="1" fill="none" opacity=".3"/>
+          <!-- compass star -->
+          <g transform="translate(130 130)">
+            <path d="M0 -78 L12 0 L0 78 L-12 0 Z" fill="#e9b888"/>
+            <path d="M-78 0 L0 -12 L78 0 L0 12 Z" fill="#c47750"/>
+            <circle r="6" fill="#fff7ec"/>
+          </g>
+          <text x="130" y="245" text-anchor="middle" font-family="Fraunces, serif" font-size="22" font-style="italic" fill="#fff7ec" letter-spacing="6">rumo</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__col">
+      <p class="footer__brand">Bharti Ramchandani</p>
+      <p class="footer__tag">Your friend in Portugal — from visa to citizenship.</p>
+    </div>
+    <div class="footer__col">
+      <p class="footer__head">Explore</p>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="rumo.html">Rumo Services</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer__col">
+      <p class="footer__head">Find me</p>
+      <a href="https://www.youtube.com/c/BhartiRamchandani" target="_blank" rel="noopener">YouTube ↗</a>
+      <a href="https://www.instagram.com/bharti.ramchandani.50/" target="_blank" rel="noopener">Instagram ↗</a>
+      <a href="https://linktr.ee/bharti.ramchandani" target="_blank" rel="noopener">Linktree ↗</a>
+    </div>
+    <div class="footer__col footer__col--note">
+      <p>Porto · Portugal</p>
+      <p>© <span id="yr"></span> Bharti Ramchandani · Rumo</p>
+      <p class="footer__legal">Bharti provides expert guidance, not legal advice.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
